@@ -86,6 +86,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "RED PLANET",
+        "description": "RED PLANET — red planet, three moons\nThe time is written on a big red planet, and three moons carry steps, heart rate and battery. Free to take.\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\nTo see the animations and AOD, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "赤い惑星 RED PLANET",
+        "description": "RED PLANET — 赤い惑星、3つの衛星\n時刻は大きな赤い惑星に書かれ、3つの衛星が歩数・心拍数・バッテリー残量を運んでいます。ご自由にどうぞ。\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。\n動きや常時表示(AOD)は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
